@@ -10,17 +10,42 @@
 <!--
     - favicon
   -->
-<link href="./assets/images/avatar-4.png" rel="shortcut icon" type="image/x-icon"/>
+
 <!--
     - custom css link
   -->
-<link href="./assets/css/style.css" rel="stylesheet"/>
+
 <!--
     - google font link
   -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+
+<style>
+:root{--bg:#101827;--panel:#182235;--panel2:#202d43;--text:#edf2fa;--muted:#aab8cc;--accent:#e4b86b;--line:#34435a;--shadow:0 18px 50px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at top right,#263750 0,#101827 48%);color:var(--text);font:15px/1.7 'Poppins',Arial,sans-serif;padding:34px 20px}
+main{max-width:1120px;margin:auto;display:grid;grid-template-columns:290px minmax(0,1fr);gap:24px;align-items:start}
+.sidebar,.main-content{background:var(--panel);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.sidebar{position:sticky;top:24px;padding:26px 22px}
+.sidebar-info{text-align:center}.avatar-box{width:150px;height:150px;margin:0 auto 18px;border-radius:50%;overflow:hidden;border:5px solid #ffffff14;background:#d9dce3}
+.avatar-box img{width:100%;height:100%;object-fit:cover}
+.name{font-size:23px;line-height:1.25;margin:0 0 10px;font-weight:600}.title{display:inline-block;margin:0;background:var(--panel2);color:var(--accent);padding:5px 14px;border-radius:30px;font-size:12px}
+.info_more-btn{display:none}.sidebar-info_more{display:block!important}.separator{height:1px;background:var(--line);margin:24px 0}
+.contacts-list{list-style:none;padding:0;margin:0;display:grid;gap:18px}.contact-item{display:flex;align-items:center;gap:13px;text-align:left;min-width:0}.icon-box{width:42px;height:42px;flex:0 0 42px;border-radius:12px;background:var(--panel2);display:grid;place-items:center;color:var(--accent);font-size:18px}
+.contact-info{min-width:0}.contact-title{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin:0}.contact-link,address{font-size:12px;color:var(--text);font-style:normal;overflow-wrap:anywhere;text-decoration:none}
+.main-content{min-height:700px}.navbar{background:#202d43;border-bottom:1px solid var(--line);padding:14px 18px}.navbar-list{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0;align-items:center}.navbar-link,.theme-toggle{border:0;background:transparent;color:var(--muted);padding:9px 13px;border-radius:10px;cursor:pointer;font:inherit;font-size:13px}.navbar-link:hover,.navbar-link.active{background:#34435a;color:var(--accent)}.theme-toggle{margin-left:auto;color:var(--accent)}
+article{display:none;padding:34px 36px 42px;animation:fade .25s ease}article.active{display:block}@keyframes fade{from{opacity:.5;transform:translateY(5px)}to{opacity:1;transform:none}}
+.article-title{font-size:29px;margin:0 0 26px;letter-spacing:.2px}.article-title:after{content:"";display:block;width:55px;height:4px;background:var(--accent);border-radius:5px;margin-top:12px}
+.about-text p,.timeline-text{color:var(--muted);margin:0 0 16px}.service-title,.skills-title{font-size:20px;margin:28px 0 18px}.service-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.service-item{display:flex;gap:15px;padding:20px;background:linear-gradient(145deg,#202d43,#182235);border:1px solid var(--line);border-radius:16px}.service-icon-box{color:var(--accent);font-size:25px;flex:0 0 32px}.service-item-title{margin:0 0 8px;font-size:15px}.service-item-text{margin:0;color:var(--muted);font-size:13px}
+.timeline{margin-bottom:30px}.title-wrapper{display:flex;align-items:center;gap:13px;margin-bottom:20px}.title-wrapper .h3{margin:0;font-size:20px}.timeline-list{list-style:none;margin:0;padding:0 0 0 25px;border-left:2px solid var(--line)}.timeline-item{position:relative;padding:0 0 24px 15px}.timeline-item:before{content:"";position:absolute;left:-32px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--panel)}.timeline-item-title{margin:0 0 6px;font-size:16px}.skills-list{list-style:none;margin:0;padding:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.skills-item{background:var(--panel2);padding:13px 16px;border-radius:12px}.skills-item h5{margin:0;font-size:13px;font-weight:500}
+a{color:var(--accent)}.mapbox{margin-top:25px;border-radius:16px;overflow:hidden}.mapbox iframe{width:100%;max-width:100%;display:block;height:300px}
+body.light{--bg:#eef2f7;--panel:#fff;--panel2:#f0f3f8;--text:#1d2939;--muted:#526174;--accent:#94671c;--line:#d9e0ea;background:#eef2f7}.light .service-item{background:#f6f8fb}
+@media(max-width:850px){body{padding:16px 10px}main{grid-template-columns:1fr}.sidebar{position:static}.sidebar-info{display:flex;align-items:center;text-align:left;gap:16px}.avatar-box{width:85px;height:85px;flex:0 0 85px;margin:0}.info_more-btn{display:none}.sidebar-info_more{display:block!important}.contacts-list{grid-template-columns:repeat(2,minmax(0,1fr))}.navbar{padding:12px}.theme-toggle{margin-left:0}article{padding:25px 22px}}
+@media(max-width:560px){.service-list,.skills-list,.contacts-list{grid-template-columns:1fr}.name{font-size:19px}.article-title{font-size:25px}.navbar-list{justify-content:center}.navbar-link,.theme-toggle{font-size:12px;padding:7px 9px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+
 </head>
 <body>
 <!--
@@ -110,7 +135,24 @@
 <!--
     - custom js link
   -->
-<script src="./assets/js/script.js"></script>
+
+<script>
+document.querySelectorAll('[data-nav-link]').forEach(button=>{
+ button.addEventListener('click',()=>{
+  const page=button.textContent.trim().toLowerCase();
+  document.querySelectorAll('[data-nav-link]').forEach(b=>b.classList.toggle('active',b===button));
+  document.querySelectorAll('article[data-page]').forEach(a=>a.classList.toggle('active',a.dataset.page===page));
+ });
+});
+const themeButton=document.getElementById('portfolioThemeToggle');
+themeButton?.addEventListener('click',()=>{
+ document.body.classList.toggle('light');
+ const light=document.body.classList.contains('light');
+ themeButton.textContent=light?'🌙 Dark Mode':'☀️ Light Mode';
+ themeButton.setAttribute('aria-pressed',String(light));
+ themeButton.setAttribute('aria-label',light?'Switch to dark mode':'Switch to light mode');
+});
+</script>
 <!--
     - ionicon link
   -->

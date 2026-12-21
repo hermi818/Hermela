@@ -1,162 +1,1077 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hermela Abiye Asnake — Computer Science graduate, data management professional, and project portfolio.">
+  <meta name="theme-color" content="#101827">
 
-<meta charset="utf-8"/>
-<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Hermela Abiye Asnake | Professional Portfolio</title>
-<!--
-    - favicon
-  -->
+  <title>Hermela Abiye Asnake | Professional Portfolio</title>
 
-<!--
-    - custom css link
-  -->
+  <!-- Portfolio favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23101827'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%23e4b86b' font-family='Georgia'%3EH%3C/text%3E%3C/svg%3E">
 
-<!--
-    - google font link
-  -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-<style>
-:root{--bg:#101827;--panel:#182235;--panel2:#202d43;--text:#edf2fa;--muted:#aab8cc;--accent:#e4b86b;--line:#34435a;--shadow:0 18px 50px #0005}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at top right,#263750 0,#101827 48%);color:var(--text);font:15px/1.7 'Poppins',Arial,sans-serif;padding:34px 20px}
-main{max-width:1120px;margin:auto;display:grid;grid-template-columns:290px minmax(0,1fr);gap:24px;align-items:start}
-.sidebar,.main-content{background:var(--panel);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
-.sidebar{position:sticky;top:24px;padding:26px 22px}
-.sidebar-info{text-align:center}.avatar-box{width:150px;height:150px;margin:0 auto 18px;border-radius:50%;overflow:hidden;border:5px solid #ffffff14;background:#d9dce3}
-.avatar-box img{width:100%;height:100%;object-fit:cover}
-.name{font-size:23px;line-height:1.25;margin:0 0 10px;font-weight:600}.title{display:inline-block;margin:0;background:var(--panel2);color:var(--accent);padding:5px 14px;border-radius:30px;font-size:12px}
-.info_more-btn{display:none}.sidebar-info_more{display:block!important}.separator{height:1px;background:var(--line);margin:24px 0}
-.contacts-list{list-style:none;padding:0;margin:0;display:grid;gap:18px}.contact-item{display:flex;align-items:center;gap:13px;text-align:left;min-width:0}.icon-box{width:42px;height:42px;flex:0 0 42px;border-radius:12px;background:var(--panel2);display:grid;place-items:center;color:var(--accent);font-size:18px}
-.contact-info{min-width:0}.contact-title{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin:0}.contact-link,address{font-size:12px;color:var(--text);font-style:normal;overflow-wrap:anywhere;text-decoration:none}
-.main-content{min-height:700px}.navbar{background:#202d43;border-bottom:1px solid var(--line);padding:14px 18px}.navbar-list{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0;align-items:center}.navbar-link,.theme-toggle{border:0;background:transparent;color:var(--muted);padding:9px 13px;border-radius:10px;cursor:pointer;font:inherit;font-size:13px}.navbar-link:hover,.navbar-link.active{background:#34435a;color:var(--accent)}.theme-toggle{margin-left:auto;color:var(--accent)}
-article{display:none;padding:34px 36px 42px;animation:fade .25s ease}article.active{display:block}@keyframes fade{from{opacity:.5;transform:translateY(5px)}to{opacity:1;transform:none}}
-.article-title{font-size:29px;margin:0 0 26px;letter-spacing:.2px}.article-title:after{content:"";display:block;width:55px;height:4px;background:var(--accent);border-radius:5px;margin-top:12px}
-.about-text p,.timeline-text{color:var(--muted);margin:0 0 16px}.service-title,.skills-title{font-size:20px;margin:28px 0 18px}.service-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.service-item{display:flex;gap:15px;padding:20px;background:linear-gradient(145deg,#202d43,#182235);border:1px solid var(--line);border-radius:16px}.service-icon-box{color:var(--accent);font-size:25px;flex:0 0 32px}.service-item-title{margin:0 0 8px;font-size:15px}.service-item-text{margin:0;color:var(--muted);font-size:13px}
-.timeline{margin-bottom:30px}.title-wrapper{display:flex;align-items:center;gap:13px;margin-bottom:20px}.title-wrapper .h3{margin:0;font-size:20px}.timeline-list{list-style:none;margin:0;padding:0 0 0 25px;border-left:2px solid var(--line)}.timeline-item{position:relative;padding:0 0 24px 15px}.timeline-item:before{content:"";position:absolute;left:-32px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--panel)}.timeline-item-title{margin:0 0 6px;font-size:16px}.skills-list{list-style:none;margin:0;padding:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.skills-item{background:var(--panel2);padding:13px 16px;border-radius:12px}.skills-item h5{margin:0;font-size:13px;font-weight:500}
-a{color:var(--accent)}.mapbox{margin-top:25px;border-radius:16px;overflow:hidden}.mapbox iframe{width:100%;max-width:100%;display:block;height:300px}
-body.light{--bg:#eef2f7;--panel:#fff;--panel2:#f0f3f8;--text:#1d2939;--muted:#526174;--accent:#94671c;--line:#d9e0ea;background:#eef2f7}.light .service-item{background:#f6f8fb}
-@media(max-width:850px){body{padding:16px 10px}main{grid-template-columns:1fr}.sidebar{position:static}.sidebar-info{display:flex;align-items:center;text-align:left;gap:16px}.avatar-box{width:85px;height:85px;flex:0 0 85px;margin:0}.info_more-btn{display:none}.sidebar-info_more{display:block!important}.contacts-list{grid-template-columns:repeat(2,minmax(0,1fr))}.navbar{padding:12px}.theme-toggle{margin-left:0}article{padding:25px 22px}}
-@media(max-width:560px){.service-list,.skills-list,.contacts-list{grid-template-columns:1fr}.name{font-size:19px}.article-title{font-size:25px}.navbar-list{justify-content:center}.navbar-link,.theme-toggle{font-size:12px;padding:7px 9px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style>
+  <style>
+    :root {
+      --bg: #101827;
+      --panel: #182235;
+      --panel2: #202d43;
+      --text: #edf2fa;
+      --muted: #aab8cc;
+      --accent: #e4b86b;
+      --line: #34435a;
+      --shadow: 0 18px 50px #0005;
+      --radius: 20px;
+    }
 
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 34px 20px;
+      min-height: 100vh;
+      background: radial-gradient(circle at top right, #263750 0, var(--bg) 48%);
+      color: var(--text);
+      font: 15px/1.7 "Poppins", Arial, sans-serif;
+      transition: background .25s, color .25s;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    button {
+      font: inherit;
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    main {
+      max-width: 1120px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 290px minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    .sidebar,
+    .main-content {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: 24px;
+      padding: 26px 22px;
+    }
+
+    .sidebar-info {
+      text-align: center;
+    }
+
+    .avatar-box {
+      width: 150px;
+      height: 150px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 5px solid #ffffff14;
+      background: #d9dce3;
+    }
+
+    .avatar-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .name {
+      font-size: 23px;
+      line-height: 1.3;
+      margin: 0 0 10px;
+      font-weight: 600;
+    }
+
+    .title {
+      display: inline-block;
+      margin: 0;
+      background: var(--panel2);
+      color: var(--accent);
+      padding: 5px 14px;
+      border-radius: 30px;
+      font-size: 12px;
+    }
+
+    .separator {
+      height: 1px;
+      background: var(--line);
+      margin: 24px 0;
+    }
+
+    .contacts-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 18px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      text-align: left;
+      min-width: 0;
+    }
+
+    .icon-box {
+      width: 42px;
+      height: 42px;
+      flex: 0 0 42px;
+      border-radius: 12px;
+      background: var(--panel2);
+      display: grid;
+      place-items: center;
+      color: var(--accent);
+      font-size: 18px;
+    }
+
+    .contact-info {
+      min-width: 0;
+    }
+
+    .contact-title {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .contact-link,
+    address {
+      font-size: 12px;
+      color: var(--text);
+      font-style: normal;
+      overflow-wrap: anywhere;
+      text-decoration: none;
+    }
+
+    .main-content {
+      min-height: 700px;
+    }
+
+    .navbar {
+      background: var(--panel2);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 18px;
+    }
+
+    .navbar-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      align-items: center;
+    }
+
+    .navbar-link,
+    .theme-toggle {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 9px 13px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 13px;
+      transition: background .2s, color .2s;
+    }
+
+    .navbar-link:hover,
+    .navbar-link.active {
+      background: var(--line);
+      color: var(--accent);
+    }
+
+    .theme-toggle {
+      margin-left: auto;
+      color: var(--accent);
+    }
+
+    article {
+      display: none;
+      padding: 34px 36px 42px;
+      animation: fade .25s ease;
+    }
+
+    article.active {
+      display: block;
+    }
+
+    @keyframes fade {
+      from {
+        opacity: .5;
+        transform: translateY(5px);
+      }
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    .article-title {
+      font-size: 29px;
+      margin: 0 0 26px;
+      letter-spacing: .2px;
+    }
+
+    .article-title::after {
+      content: "";
+      display: block;
+      width: 55px;
+      height: 4px;
+      background: var(--accent);
+      border-radius: 5px;
+      margin-top: 12px;
+    }
+
+    .about-text p,
+    .timeline-text {
+      color: var(--muted);
+      margin: 0 0 16px;
+    }
+
+    .service-title,
+    .skills-title {
+      font-size: 20px;
+      margin: 28px 0 18px;
+    }
+
+    .service-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .service-item {
+      display: flex;
+      gap: 15px;
+      padding: 20px;
+      background: linear-gradient(145deg, var(--panel2), var(--panel));
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+
+    .service-icon-box {
+      color: var(--accent);
+      font-size: 25px;
+      flex: 0 0 32px;
+    }
+
+    .service-item-title {
+      margin: 0 0 8px;
+      font-size: 15px;
+    }
+
+    .service-item-text {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .timeline {
+      margin-bottom: 30px;
+    }
+
+    .title-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      margin-bottom: 20px;
+    }
+
+    .title-wrapper .h3 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    .timeline-list {
+      list-style: none;
+      margin: 0;
+      padding: 0 0 0 25px;
+      border-left: 2px solid var(--line);
+    }
+
+    .timeline-item {
+      position: relative;
+      padding: 0 0 24px 15px;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -32px;
+      top: 8px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 3px solid var(--panel);
+    }
+
+    .timeline-item-title {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+
+    .skills-list {
+      list-style: none;
+      margin: 0;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .skills-item {
+      background: var(--panel2);
+      padding: 13px 16px;
+      border-radius: 12px;
+    }
+
+    .skills-item h5 {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    /* Portfolio project cards */
+
+    .projects-intro {
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      padding: 23px;
+      background: linear-gradient(145deg, var(--panel2), var(--panel));
+      border: 1px solid var(--line);
+      border-radius: 17px;
+      transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent);
+      box-shadow: 0 14px 30px #0003;
+    }
+
+    .project-icon {
+      width: 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      border-radius: 15px;
+      background: #e4b86b18;
+      color: var(--accent);
+      font-size: 25px;
+      margin-bottom: 18px;
+    }
+
+    .project-card h3 {
+      font-size: 17px;
+      margin: 0 0 10px;
+      line-height: 1.5;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 20px;
+      flex-grow: 1;
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      align-self: flex-start;
+      padding: 9px 14px;
+      border: 1px solid var(--accent);
+      border-radius: 9px;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 500;
+      transition: background .2s, color .2s;
+    }
+
+    .project-link:hover {
+      background: var(--accent);
+      color: #101827;
+    }
+
+    .project-status {
+      display: inline-block;
+      width: fit-content;
+      font-size: 11px;
+      color: var(--accent);
+      background: #e4b86b18;
+      border-radius: 20px;
+      padding: 4px 10px;
+      margin-bottom: 13px;
+    }
+
+    .mapbox {
+      margin-top: 25px;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .mapbox iframe {
+      width: 100%;
+      display: block;
+      height: 300px;
+      border: 0;
+    }
+
+    /* Light theme */
+
+    body.light {
+      --bg: #eef2f7;
+      --panel: #ffffff;
+      --panel2: #f0f3f8;
+      --text: #1d2939;
+      --muted: #526174;
+      --accent: #94671c;
+      --line: #d9e0ea;
+      background: #eef2f7;
+    }
+
+    body.light .project-link:hover {
+      color: #ffffff;
+      background: #94671c;
+    }
+
+    @media (max-width: 850px) {
+      body {
+        padding: 16px 10px;
+      }
+
+      main {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar {
+        position: static;
+      }
+
+      .sidebar-info {
+        display: flex;
+        align-items: center;
+        text-align: left;
+        gap: 16px;
+      }
+
+      .avatar-box {
+        width: 85px;
+        height: 85px;
+        flex: 0 0 85px;
+        margin: 0;
+      }
+
+      .contacts-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .navbar {
+        padding: 12px;
+      }
+
+      .theme-toggle {
+        margin-left: 0;
+      }
+
+      article {
+        padding: 25px 22px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .service-list,
+      .skills-list,
+      .contacts-list,
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .name {
+        font-size: 19px;
+      }
+
+      .article-title {
+        font-size: 25px;
+      }
+
+      .navbar-list {
+        justify-content: center;
+      }
+
+      .navbar-link,
+      .theme-toggle {
+        font-size: 12px;
+        padding: 7px 9px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<!--
-    - #MAIN
-  -->
-<main>
-<!--
-      - #SIDEBAR
-    -->
-<aside class="sidebar" data-sidebar="">
-<div class="sidebar-info">
-<figure class="avatar-box">
-<img alt="Hermela Abiye Asnake portrait" src="./hermela-profile.jpg" width="80"/>
-</figure>
-<div class="info-content">
-<h1 class="name" title="Hermela Abiye Asnake">Hermela Abiye Asnake</h1>
-<p class="title">Computer Science Graduate</p>
-<!--  </br>
-          <p class="title">Startup Founder of LazrusSolution</p>-->
+  <main>
 
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-info">
+        <figure class="avatar-box">
+          <img
+            src="./hermela-profile.jpg"
+            alt="Hermela Abiye Asnake portrait"
+            width="150"
+            height="150"
+          >
+        </figure>
 
-<!-- <p class="title">Social media Manager</p> -->
-</div>
-<button class="info_more-btn" data-sidebar-btn="">
-<span>Show Contacts</span>
-<ion-icon name="chevron-down"></ion-icon>
-</button>
-</div>
-<div class="sidebar-info_more">
-<div class="separator"></div>
-<ul class="contacts-list"><li class="contact-item"><div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div><div class="contact-info"><p class="contact-title">Email</p><a class="contact-link" href="mailto:hermiabiye0@gmail.com">hermiabiye0@gmail.com</a></div></li><li class="contact-item"><div class="icon-box"><ion-icon name="phone-portrait-outline"></ion-icon></div><div class="contact-info"><p class="contact-title">Phone</p><a class="contact-link" href="tel:+251960652967">+251 960 652 967</a></div></li><li class="contact-item"><div class="icon-box"><ion-icon name="location-outline"></ion-icon></div><div class="contact-info"><p class="contact-title">Location</p><address>Addis Ababa, Ethiopia</address></div></li></ul>
-<div class="separator"></div>
+        <div class="info-content">
+          <h1 class="name">Hermela Abiye Asnake</h1>
+          <p class="title">Computer Science Graduate</p>
+        </div>
+      </div>
 
-</div>
-</aside>
-<!--
-      - #main-content
-    -->
-<div class="main-content">
-<!--
-        - #NAVBAR
-      -->
-<nav class="navbar">
-<ul class="navbar-list">
-<li class="navbar-item">
-<button class="navbar-link active" data-nav-link="">About</button>
-</li>
-<li class="navbar-item">
-<button class="navbar-link" data-nav-link="">Resume</button>
-</li>
-<li class="navbar-item">
-<button class="navbar-link" data-nav-link="">Portfolio</button>
-</li>
-<li class="navbar-item">
-<button class="navbar-link" data-nav-link="">Blog</button>
-</li>
-<li class="navbar-item">
-<button class="navbar-link" data-nav-link="">Contact</button>
-</li>
-<li class="navbar-item theme-control">
-<button aria-label="Switch to dark mode" aria-pressed="false" class="theme-toggle" id="portfolioThemeToggle" type="button">🌓 Dark Mode</button>
-</li>
-</ul>
-</nav>
-<!--
-        - #ABOUT
-      -->
-<article class="about active" data-page="about"><header><h2 class="h2 article-title">About Me</h2></header><section class="about-text"><p>Hermela Abiye Asnake is a Computer Science graduate from Addis Ababa University with practical experience as a Data Encoder at Intech Computers. She is detail-oriented and experienced in accurately managing and processing large volumes of data while maintaining reliable, error-free records.</p><p>She brings strong organizational, analytical, and problem-solving skills, and works effectively both independently and collaboratively. Her focus is on data quality, efficient workflows, consistency, and contributing positively to professional teams.</p></section><section class="service"><h3 class="h3 service-title">Professional Strengths</h3><ul class="service-list"><li class="service-item"><div class="service-icon-box"><ion-icon name="database-outline"></ion-icon></div><div class="service-content-box"><h4 class="h4 service-item-title">Data Entry &amp; Data Management</h4><p class="service-item-text">Accurate entry, updating, and maintenance of company records and large datasets.</p></div></li><li class="service-item"><div class="service-icon-box"><ion-icon name="checkmark-done-outline"></ion-icon></div><div class="service-content-box"><h4 class="h4 service-item-title">Data Quality &amp; Accuracy</h4><p class="service-item-text">Careful validation, identifying inconsistencies, and helping maintain dependable information.</p></div></li><li class="service-item"><div class="service-icon-box"><ion-icon name="people-outline"></ion-icon></div><div class="service-content-box"><h4 class="h4 service-item-title">Teamwork &amp; Customer Service</h4><p class="service-item-text">Clear communication, collaboration, and a helpful approach to supporting users and colleagues.</p></div></li></ul></section></article>
-<!--
-        - #RESUME
-      -->
-<article class="resume" data-page="resume"><header><h2 class="h2 article-title">Resume</h2></header><section class="timeline"><div class="title-wrapper"><div class="icon-box"><ion-icon name="book-outline"></ion-icon></div><h3 class="h3">Education</h3></div><ol class="timeline-list"><li class="timeline-item"><h4 class="h4 timeline-item-title">Addis Ababa University</h4><p class="timeline-text"><strong>Bachelor's Degree in Computer Science</strong><br/>Graduated with a foundation in technology, analytical thinking, and problem-solving.</p></li></ol></section><section class="timeline"><div class="title-wrapper"><div class="icon-box"><ion-icon name="briefcase-outline"></ion-icon></div><h3 class="h3">Work Experience</h3></div><ol class="timeline-list"><li class="timeline-item"><h4 class="h4 timeline-item-title">Data Encoder — INTECH Computers</h4><p class="timeline-text">Entered, updated, and maintained large volumes of data in company systems. Ensured information was processed efficiently and accurately, supporting smooth operations and dependable records.</p><p class="timeline-text">Used data management software and adapted quickly to new tools. Managed multiple tasks and deadlines, collaborated with colleagues to identify data inconsistencies, and contributed ideas to improve workflows, productivity, and data quality.</p></li></ol></section><section class="skill"><h3 class="h3 skills-title">Core Skills</h3><ul class="skills-list content-card"><li class="skills-item"><div class="title-wrapper"><h5 class="h5">Attention to Detail &amp; Accuracy</h5></div></li><li class="skills-item"><div class="title-wrapper"><h5 class="h5">Data Entry &amp; Data Maintenance</h5></div></li><li class="skills-item"><div class="title-wrapper"><h5 class="h5">Organization &amp; Time Management</h5></div></li><li class="skills-item"><div class="title-wrapper"><h5 class="h5">Analytical Thinking &amp; Problem-Solving</h5></div></li><li class="skills-item"><div class="title-wrapper"><h5 class="h5">Teamwork &amp; Independent Work</h5></div></li><li class="skills-item"><div class="title-wrapper"><h5 class="h5">Customer Service Excellence</h5></div></li><li class="skills-item"><div class="title-wrapper"><h5 class="h5">Fashion Design &amp; Styling Knowledge</h5></div></li></ul></section><section class="timeline"><div class="title-wrapper"><div class="icon-box"><ion-icon name="language-outline"></ion-icon></div><h3 class="h3">Languages</h3></div><ol class="timeline-list"><li class="timeline-item"><h4 class="h4 timeline-item-title">English</h4><p class="timeline-text">Fluent</p></li><li class="timeline-item"><h4 class="h4 timeline-item-title">Amharic</h4><p class="timeline-text">Fluent</p></li></ol></section></article>
-<!--
-        - #PORTFOLIO
-      -->
-<article class="portfolio" data-page="portfolio"><header><h2 class="h2 article-title">Professional Capabilities</h2></header><section class="about-text"><p>This section highlights the skills and work areas supported by Hermela's CV. No unverified project links or invented portfolio projects are included.</p></section><section class="service"><h3 class="h3 service-title">Areas of Contribution</h3><ul class="service-list"><li class="service-item"><div class="service-icon-box"><ion-icon name="document-text-outline"></ion-icon></div><div class="service-content-box"><h4 class="h4 service-item-title">Reliable Record Processing</h4><p class="service-item-text">Structured data entry, updating, and record maintenance.</p></div></li><li class="service-item"><div class="service-icon-box"><ion-icon name="shield-checkmark-outline"></ion-icon></div><div class="service-content-box"><h4 class="h4 service-item-title">Data Integrity</h4><p class="service-item-text">Accuracy checks and identifying inconsistencies to support trustworthy data.</p></div></li><li class="service-item"><div class="service-icon-box"><ion-icon name="trending-up-outline"></ion-icon></div><div class="service-content-box"><h4 class="h4 service-item-title">Workflow Improvement</h4><p class="service-item-text">Organized task handling and practical suggestions to improve efficiency.</p></div></li></ul></section></article>
-<!--
-        - #BLOG
-      -->
-<article class="blog" data-page="blog"><header><h2 class="h2 article-title">Career Focus</h2></header><section class="about-text"><p>Committed to accurate data handling, continuous learning, dependable teamwork, and improving the quality and efficiency of day-to-day operations.</p><p>Interested in contributing computer science knowledge, analytical skills, and data management experience to a professional organization.</p></section></article>
-<!--
-        - #CONTACT
-      -->
-<article class="contact" data-page="contact"><header><h2 class="h2 article-title">Contact</h2></header><section class="about-text"><p>For professional inquiries, please get in touch.</p><ul><li><strong>Email:</strong> <a href="mailto:hermiabiye0@gmail.com">hermiabiye0@gmail.com</a></li><li><strong>Phone:</strong> <a href="tel:+251960652967">+251 960 652 967</a></li><li><strong>Location:</strong> Addis Ababa, Ethiopia</li></ul></section><section class="mapbox"><figure><iframe allowfullscreen="" height="450" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Addis%20Ababa%2C%20Ethiopia&amp;z=12&amp;output=embed" style="border:0;" title="Map of Addis Ababa, Ethiopia" width="600"></iframe></figure></section></article>
-</div>
-</main>
-<!--
-    - custom js link
-  -->
+      <div class="sidebar-info-more">
+        <div class="separator"></div>
 
-<script>
-document.querySelectorAll('[data-nav-link]').forEach(button=>{
- button.addEventListener('click',()=>{
-  const page=button.textContent.trim().toLowerCase();
-  document.querySelectorAll('[data-nav-link]').forEach(b=>b.classList.toggle('active',b===button));
-  document.querySelectorAll('article[data-page]').forEach(a=>a.classList.toggle('active',a.dataset.page===page));
- });
-});
-const themeButton=document.getElementById('portfolioThemeToggle');
-themeButton?.addEventListener('click',()=>{
- document.body.classList.toggle('light');
- const light=document.body.classList.contains('light');
- themeButton.textContent=light?'🌙 Dark Mode':'☀️ Light Mode';
- themeButton.setAttribute('aria-pressed',String(light));
- themeButton.setAttribute('aria-label',light?'Switch to dark mode':'Switch to light mode');
-});
-</script>
-<!--
-    - ionicon link
-  -->
-<script src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js" type="module"></script>
-<script nomodule="" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+        <ul class="contacts-list">
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <a class="contact-link" href="mailto:hermiabiye0@gmail.com">
+                hermiabiye0@gmail.com
+              </a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+              <a class="contact-link" href="tel:+251960652967">
+                +251 960 652 967
+              </a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+              <address>Addis Ababa, Ethiopia</address>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <div class="main-content">
+
+      <!-- Navigation -->
+      <nav class="navbar" aria-label="Main navigation">
+        <ul class="navbar-list">
+          <li>
+            <button class="navbar-link active" data-nav-link="about" aria-current="page">
+              About
+            </button>
+          </li>
+          <li>
+            <button class="navbar-link" data-nav-link="resume">
+              Resume
+            </button>
+          </li>
+          <li>
+            <button class="navbar-link" data-nav-link="portfolio">
+              Portfolio
+            </button>
+          </li>
+          <li>
+            <button class="navbar-link" data-nav-link="blog">
+              Blog
+            </button>
+          </li>
+          <li>
+            <button class="navbar-link" data-nav-link="contact">
+              Contact
+            </button>
+          </li>
+          <li>
+            <button
+              class="theme-toggle"
+              id="portfolioThemeToggle"
+              type="button"
+              aria-label="Switch to light mode"
+              aria-pressed="false"
+            >
+              ☀️ Light Mode
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- About -->
+      <article class="about active" data-page="about">
+        <header>
+          <h2 class="article-title">About Me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            Hermela Abiye Asnake is a Computer Science graduate from Addis
+            Ababa University with practical experience as a Data Encoder at
+            INTECH Computers. She is detail-oriented and experienced in
+            accurately managing and processing large volumes of data while
+            maintaining reliable, error-free records.
+          </p>
+
+          <p>
+            She brings strong organizational, analytical, and problem-solving
+            skills, and works effectively both independently and
+            collaboratively. Her focus is on data quality, efficient
+            workflows, consistency, and contributing positively to
+            professional teams.
+          </p>
+        </section>
+
+        <section>
+          <h3 class="service-title">Professional Strengths</h3>
+
+          <ul class="service-list">
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="server-outline"></ion-icon>
+              </div>
+              <div>
+                <h4 class="service-item-title">Data Entry &amp; Data Management</h4>
+                <p class="service-item-text">
+                  Accurate entry, updating, and maintenance of company
+                  records and large datasets.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="checkmark-done-outline"></ion-icon>
+              </div>
+              <div>
+                <h4 class="service-item-title">Data Quality &amp; Accuracy</h4>
+                <p class="service-item-text">
+                  Careful validation, identifying inconsistencies, and
+                  helping maintain dependable information.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="people-outline"></ion-icon>
+              </div>
+              <div>
+                <h4 class="service-item-title">Teamwork &amp; Customer Service</h4>
+                <p class="service-item-text">
+                  Clear communication, collaboration, and a helpful approach
+                  to supporting users and colleagues.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <!-- Resume -->
+      <article class="resume" data-page="resume">
+        <header>
+          <h2 class="article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="timeline-item-title">Addis Ababa University</h4>
+              <p class="timeline-text">
+                <strong>Bachelor's Degree in Computer Science</strong><br>
+                Graduated with a foundation in technology, analytical
+                thinking, and problem-solving.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="briefcase-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Work Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="timeline-item-title">
+                Data Encoder — INTECH Computers
+              </h4>
+              <p class="timeline-text">
+                Entered, updated, and maintained large volumes of data in
+                company systems. Ensured information was processed
+                efficiently and accurately, supporting smooth operations
+                and dependable records.
+              </p>
+              <p class="timeline-text">
+                Used data management software and adapted quickly to new
+                tools. Managed multiple tasks and deadlines, collaborated
+                with colleagues to identify data inconsistencies, and
+                contributed ideas to improve workflows, productivity,
+                and data quality.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section>
+          <h3 class="skills-title">Core Skills</h3>
+
+          <ul class="skills-list">
+            <li class="skills-item"><h5>Attention to Detail &amp; Accuracy</h5></li>
+            <li class="skills-item"><h5>Data Entry &amp; Data Maintenance</h5></li>
+            <li class="skills-item"><h5>Organization &amp; Time Management</h5></li>
+            <li class="skills-item"><h5>Analytical Thinking &amp; Problem-Solving</h5></li>
+            <li class="skills-item"><h5>Teamwork &amp; Independent Work</h5></li>
+            <li class="skills-item"><h5>Customer Service Excellence</h5></li>
+            <li class="skills-item"><h5>Fashion Design &amp; Styling Knowledge</h5></li>
+          </ul>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="language-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Languages</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="timeline-item-title">English</h4>
+              <p class="timeline-text">Fluent</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="timeline-item-title">Amharic</h4>
+              <p class="timeline-text">Fluent</p>
+            </li>
+          </ol>
+        </section>
+      </article>
+
+      <!-- Portfolio -->
+      <article class="portfolio" data-page="portfolio">
+        <header>
+          <h2 class="article-title">My Projects</h2>
+        </header>
+
+        <section>
+          <p class="projects-intro">
+            Explore selected projects and digital experiences. Each project
+            below links directly to its live application.
+          </p>
+
+          <div class="projects-grid">
+
+            <!-- Travel Management System -->
+            <div class="project-card">
+              <div class="project-icon">
+                <ion-icon name="airplane-outline"></ion-icon>
+              </div>
+
+              <span class="project-status">Live Project</span>
+
+              <h3>Travel Management System</h3>
+
+              <p>
+                A travel management application designed to provide an
+                online experience for exploring and managing travel-related
+                services.
+              </p>
+
+              <a
+                class="project-link"
+                href="https://travel-management-system-erda.onrender.com/index.php"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit the Travel Management System website"
+              >
+                Visit Live Website
+                <ion-icon name="open-outline"></ion-icon>
+              </a>
+            </div>
+
+            <!-- Mindful Ethiopia -->
+            <div class="project-card">
+              <div class="project-icon">
+                <ion-icon name="leaf-outline"></ion-icon>
+              </div>
+
+              <span class="project-status">Live Project</span>
+
+              <h3>Mindful Ethiopia — Wellbeing Path</h3>
+
+              <p>
+                A wellbeing-focused digital platform offering a welcoming
+                online space for discovering wellbeing information and
+                support resources.
+              </p>
+
+              <a
+                class="project-link"
+                href="https://mindful-ethiopia-wellbeing-path.lovable.app/help"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Mindful Ethiopia Wellbeing Path"
+              >
+                Explore Project
+                <ion-icon name="open-outline"></ion-icon>
+              </a>
+            </div>
+
+          </div>
+        </section>
+
+        <section>
+          <h3 class="service-title">Areas of Contribution</h3>
+
+          <ul class="service-list">
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="document-text-outline"></ion-icon>
+              </div>
+              <div>
+                <h4 class="service-item-title">Reliable Record Processing</h4>
+                <p class="service-item-text">
+                  Structured data entry, updating, and record maintenance.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="shield-checkmark-outline"></ion-icon>
+              </div>
+              <div>
+                <h4 class="service-item-title">Data Integrity</h4>
+                <p class="service-item-text">
+                  Accuracy checks and identifying inconsistencies to
+                  support trustworthy data.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="trending-up-outline"></ion-icon>
+              </div>
+              <div>
+                <h4 class="service-item-title">Workflow Improvement</h4>
+                <p class="service-item-text">
+                  Organized task handling and practical suggestions
+                  to improve efficiency.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <!-- Blog -->
+      <article class="blog" data-page="blog">
+        <header>
+          <h2 class="article-title">Career Focus</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            Committed to accurate data handling, continuous learning,
+            dependable teamwork, and improving the quality and efficiency
+            of day-to-day operations.
+          </p>
+
+          <p>
+            Interested in contributing computer science knowledge,
+            analytical skills, and data management experience to a
+            professional organization.
+          </p>
+        </section>
+      </article>
+
+      <!-- Contact -->
+      <article class="contact" data-page="contact">
+        <header>
+          <h2 class="article-title">Contact</h2>
+        </header>
+
+        <section class="about-text">
+          <p>For professional inquiries, please get in touch.</p>
+
+          <ul>
+            <li>
+              <strong>Email:</strong>
+              <a href="mailto:hermiabiye0@gmail.com">hermiabiye0@gmail.com</a>
+            </li>
+            <li>
+              <strong>Phone:</strong>
+              <a href="tel:+251960652967">+251 960 652 967</a>
+            </li>
+            <li>
+              <strong>Location:</strong> Addis Ababa, Ethiopia
+            </li>
+          </ul>
+        </section>
+
+        <section class="mapbox">
+          <iframe
+            loading="lazy"
+            title="Map of Addis Ababa, Ethiopia"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Addis%20Ababa%2C%20Ethiopia&amp;z=12&amp;output=embed"
+            allowfullscreen
+          ></iframe>
+        </section>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Icon library -->
+  <script
+    type="module"
+    src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js">
+  </script>
+  <script
+    nomodule
+    src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js">
+  </script>
+
+  <!-- Portfolio interactions -->
+  <script>
+    // Navigation between portfolio sections
+    const navigationButtons = document.querySelectorAll("[data-nav-link]");
+    const portfolioPages = document.querySelectorAll("article[data-page]");
+
+    navigationButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const selectedPage = button.dataset.navLink;
+
+        navigationButtons.forEach((item) => {
+          item.classList.remove("active");
+          item.removeAttribute("aria-current");
+        });
+
+        portfolioPages.forEach((page) => {
+          page.classList.toggle(
+            "active",
+            page.dataset.page === selectedPage
+          );
+        });
+
+        button.classList.add("active");
+        button.setAttribute("aria-current", "page");
+      });
+    });
+
+    // Light and dark theme toggle
+    const themeButton = document.getElementById("portfolioThemeToggle");
+
+    themeButton.addEventListener("click", () => {
+      const isLight = document.body.classList.toggle("light");
+
+      themeButton.textContent = isLight
+        ? "🌙 Dark Mode"
+        : "☀️ Light Mode";
+
+      themeButton.setAttribute(
+        "aria-pressed",
+        String(isLight)
+      );
+
+      themeButton.setAttribute(
+        "aria-label",
+        isLight
+          ? "Switch to dark mode"
+          : "Switch to light mode"
+      );
+    });
+  </script>
 </body>
 </html>
